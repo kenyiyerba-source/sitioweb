@@ -1,0 +1,28 @@
+:root{
+  --green:#198754;
+  --soft:#f7f9f7;
+}
+
+/* HERO */
+.hero{
+  background: linear-gradient(0deg, rgba(25,135,84,0.25), rgba(25,135,84,0.25)), url('https://images.pexels.com/photos/4199099/pexels-photo-4199099.jpeg') center/cover no-repeat;
+  height: 360px;
+}
+
+/* Cards */
+.card-img-top{
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Botones whatsapp pequeños */
+.btn-whatsapp{ width:56px; display:flex; align-items:center; justify-content:center; }
+
+/* Estilos carrito imagen */
+#cart-items img{ width:70px; height:70px; object-fit:cover; border-radius:6px; }
+
+/* Responsive tweaks */
+@media (max-width:576px){
+  .hero{ height:240px; }
+  .card-img-top{ height:180px; }
+}

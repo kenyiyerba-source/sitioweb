@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EcoMarket - Tienda Orgánica</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"> <i class="bi bi-bag-heart-fill text-success"></i> EcoMarket</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#destacados">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#beneficios">Beneficios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center ms-3">
+          <a id="btn-login" class="btn btn-outline-success me-2" href="#" data-bs-toggle="modal" data-bs-target="#authModal">
+            <i class="bi bi-person"></i> <span id="user-name">Iniciar</span>
+          </a>
+
+          <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#cartModal">
+            <i class="bi bi-cart"></i> Carrito (<span id="cart-count">0</span>)
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->   
+  <header class="hero text-white text-center d-flex align-items-center">
+    <div class="container py-5">
+        <img src="https://www.gob.mx/cms/uploads/article/main_image/37672/PRODUCTOS_ORGANICOS.jpg" class="card-img-top" alt="Organicos">
+      <h1 class="display-5 fw-bold">Productos orgánicos y frescos directo a tu hogar</h1>      
+      <p class="lead mb-4">Calidad, sostenibilidad y entrega rápida.</p>
+      <a href="#destacados" class="btn btn-lg btn-light text-success">Ver Productos</a>
+      
+    </div>
+  </header>
+
+  <!-- PRODUCTOS DESTACADOS -->
+  <section id="destacados" class="container py-5">
+    <h2 class="text-center fw-bold mb-4">Productos De Calidad</h2>
+
+    <div id="product-grid" class="row g-4">
+      <!-- PRODUCT CARDS (puedes añadir más manualmente o cargarlas dinámicamente) -->
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://metroio.vtexassets.com/arquivos/ids/304494-800-auto?v=638179480547800000&width=800&height=auto&aspect=true" class="card-img-top" alt="Fresas">
+          <div class="card-body">
+            <h5 class="card-title">Fresas</h5>
+            <p class="card-text">Alto contenido de antioxidantes como la vitamina C, su aporte de fibra para la salud digestiva, y su bajo contenido calórico, lo que las hace ideales para el control de peso.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p01"
+                data-name="fresas"
+                data-price="8.50"
+                data-img="https://metroio.vtexassets.com/arquivos/ids/304494-800-auto?v=638179480547800000&width=800&height=auto&aspect=true">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Fresas"
+                data-price="8.50">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt2HvV0rA0NNgUKiDFQT6BtZQC94Lm-U7HCw&s" class="card-img-top" alt="Espinacas">
+          <div class="card-body">
+            <h5 class="card-title">Espinacas</h5>
+            <p class="card-text">Excelente fuente de vitaminas (K, A, C y ácido fólico) y minerales (hierro, calcio, magnesio y potasio).</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p02"
+                data-name="Espinacas"
+                data-price="15.00"
+                data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt2HvV0rA0NNgUKiDFQT6BtZQC94Lm-U7HCw&s">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Espinacas"
+                data-price="15.00">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://www.ulmapackaging.com/es/soluciones-de-envasado/hortofruticola/fruta-fresca-en-bandeja/envasado-de-manzanas-en-bandeja-en-film-extensible/@@download/image/1941.jpg" class="card-img-top" alt="Manzanas">
+          <div class="card-body">
+            <h5 class="card-title">Manzanas</h5>
+            <p class="card-text">Excelente fuente de fibra (pectina) que ayuda a la digestión, regula los niveles de azúcar en la sangre y contribuye a la salud cardiovascular al disminuir el colesterol.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Manzanas"
+                data-price="6.20"
+                data-img="https://www.ulmapackaging.com/es/soluciones-de-envasado/hortofruticola/fruta-fresca-en-bandeja/envasado-de-manzanas-en-bandeja-en-film-extensible/@@download/image/1941.jpg">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Manzanas"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://www.elreclot.com/wp-content/uploads/2016/09/Bandeja_uva_500gr1.jpg" alt="Uvas">
+          <div class="card-body">
+            <h5 class="card-title">Uvas</h5>
+            <p class="card-text">Mejora de la salud cardiovascular y ocular, el alivio del estreñimiento y la ayuda a la recuperación de la fatiga.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Uvas"
+                data-price="6.20"
+                data-img="https://www.elreclot.com/wp-content/uploads/2016/09/Bandeja_uva_500gr1.jpg">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Uvas"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://www.enfajado.es/Product%20Pictures%20-%20ARCHIVE/7433/image-thumb__7433__contentImage/banded-apples-in-tray-b.23b27f86.jpg" alt="Melocotones">
+          <div class="card-body">
+            <h5 class="card-title">Melocotones</h5>
+            <p class="card-text">Es una fruta hidratante y nutritiva, rica en vitaminas A y C, fibra y potasio.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Melocotones"
+                data-price="6.20"
+                data-img="https://www.enfajado.es/Product%20Pictures%20-%20ARCHIVE/7433/image-thumb__7433__contentImage/banded-apples-in-tray-b.23b27f86.jpg">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Melocotones"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://i.pinimg.com/474x/9c/61/18/9c6118874e280f9f2c72f03f84bb4729.jpg" alt="Aguacate">
+          <div class="card-body">
+            <h5 class="card-title">Aguacate</h5>
+            <p class="card-text">Mejora de la digestión, la protección del corazón gracias a sus grasas saludables y potasio, y la salud ocular debido a su contenido de luteína y zeaxantina.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Aguacate"
+                data-price="6.20"
+                data-img="https://i.pinimg.com/474x/9c/61/18/9c6118874e280f9f2c72f03f84bb4729.jpg">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Aguacate"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT78mWXLaqd_4Orlf7hcQLO52ajRH9YR6-ovA&s" alt="Tomate">
+          <div class="card-body">
+            <h5 class="card-title">Tomate</h5>
+            <p class="card-text">Propiedades antioxidantes (gracias al licopeno y la vitamina C), la mejora de la salud cardiovascular y la digestión, y la protección de la piel.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Tomate"
+                data-price="6.20"
+                data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT78mWXLaqd_4Orlf7hcQLO52ajRH9YR6-ovA&s">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Tomate"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://thumbs.dreamstime.com/z/empaquetado-de-naranjas-55141091.jpg" alt="Naranja">
+          <div class="card-body">
+            <h5 class="card-title">Naranja</h5>
+            <p class="card-text">Alto contenido de vitamina C, que refuerza el sistema inmunológico, ayuda a la cicatrización y combate el daño celular gracias a su acción antioxidante.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Naranja"
+                data-price="6.20"
+                data-img="https://thumbs.dreamstime.com/z/empaquetado-de-naranjas-55141091.jpg">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Naranja"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://s.alicdn.com/@sc04/kf/Hdf135054744d44a3a0dc0bf001d28f6cN/Frozen-Food-Packaging-Bag-Custom-Clear-Plastic-Pack-Baby-Carrot-Frozen-Fruit-Vegetables-Packaging-Bags-with-Logo.jpg" alt="Zanahoria">
+          <div class="card-body">
+            <h5 class="card-title">Zanahoria</h5>
+            <p class="card-text">Mejora de la visión y la protección ocular gracias a sus antioxidantes y betacarotenos.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Zanahoria"
+                data-price="6.20"
+                data-img="https://s.alicdn.com/@sc04/kf/Hdf135054744d44a3a0dc0bf001d28f6cN/Frozen-Food-Packaging-Bag-Custom-Clear-Plastic-Pack-Baby-Carrot-Frozen-Fruit-Vegetables-Packaging-Bags-with-Logo.jpg">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Zanahoria"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://nutrimix.pe/wp-content/uploads/2022/12/hojuela-de-avena-nutrimix-1kg.webp" alt="Avena">
+          <div class="card-body">
+            <h5 class="card-title">Avena</h5>
+            <p class="card-text">Mejoras en la salud cardiovascular al reducir el colesterol, control de peso gracias a su fibra, y regulación del azúcar en sangre.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Avena"
+                data-price="6.20"
+                data-img="https://nutrimix.pe/wp-content/uploads/2022/12/hojuela-de-avena-nutrimix-1kg.webp">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Avena"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://biomercado.com.pe/wp-content/uploads/2019/05/arroa-integral.jpg" alt="Arroz integral">
+          <div class="card-body">
+            <h5 class="card-title">Arroz integral</h5>
+            <p class="card-text">Mejora de la digestión y la saciedad, el control de los niveles de azúcar en sangre y colesterol, y un menor riesgo de enfermedades crónicas como la diabetes y las cardiovasculares.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Arroz integral"
+                data-price="6.20"
+                data-img="https://biomercado.com.pe/wp-content/uploads/2019/05/arroa-integral.jpg">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Arroz integral"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://plazavea.vteximg.com.br/arquivos/ids/30213071-512-512/20376371.jpg" alt="Frijoles">
+          <div class="card-body">
+            <h5 class="card-title">Frijoles</h5>
+            <p class="card-text">El control del peso, la reducción del colesterol y la prevención de enfermedades crónicas debido a su alto contenido de fibra, proteínas y nutrientes.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Frijoles"
+                data-price="6.20"
+                data-img="https://plazavea.vteximg.com.br/arquivos/ids/30213071-512-512/20376371.jpg">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Frijoles"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://s.alicdn.com/@sc04/kf/H224858e3cf334b0eade20869884e898aQ/Customized-Matte-Sealable-Zipper-Cashew-Almonds-Nuts-Aluminium-Foil-Plastic-Packaging-Pouch-Bags.jpg_300x300.jpghttps://via.placeholder.com/250" alt="Almendras">
+          <div class="card-body">
+            <h5 class="card-title">Almendras</h5>
+            <p class="card-text">ejora de la salud cardiovascular, el control del azúcar en sangre y del peso, la mejora de la digestión y la protección celular. </p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Almendras"
+                data-price="6.20"
+                data-img="https://s.alicdn.com/@sc04/kf/H224858e3cf334b0eade20869884e898aQ/Customized-Matte-Sealable-Zipper-Cashew-Almonds-Nuts-Aluminium-Foil-Plastic-Packaging-Pouch-Bags.jpg_300x300.jpghttps://via.placeholder.com/250">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Almendras"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://image.made-in-china.com/2f0j00MQjkgpsBhqrz/Packaging-Nuts-Bags-Dried-Zipper-Snacks-Packs-Transparent-Stand-up-Pouch-Zip-Lock-Food-Packaging-Food-Storage-Ziplock-Bag.webp" alt="Nueces">
+          <div class="card-body">
+            <h5 class="card-title">Nueces</h5>
+            <p class="card-text">Ayudan a reducir el colesterol y la presión arterial, mejoran la función cognitiva, disminuyen la inflamación y promueven una sensación de saciedad. También contribuyen al desarrollo muscular y óseo, al sistema inmunológico y pueden mejorar la calidad de la piel y el cabello.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Nueces"
+                data-price="6.20"
+                data-img="https://image.made-in-china.com/2f0j00MQjkgpsBhqrz/Packaging-Nuts-Bags-Dried-Zipper-Snacks-Packs-Transparent-Stand-up-Pouch-Zip-Lock-Food-Packaging-Food-Storage-Ziplock-Bag.webp">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Nueces"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxCcfwxSzlb2cb4cfkkxA3LS4oqm8lYZWoDw&s" alt="Leche">
+          <div class="card-body">
+            <h5 class="card-title">Leche</h5>
+            <p class="card-text">s una fuente de nutrientes esenciales como calcio, proteínas, vitaminas A, B12, D y fósforo, que son vitales para el desarrollo de huesos y dientes fuertes y para el funcionamiento del cuerpo.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Leche"
+                data-price="6.20"
+                data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxCcfwxSzlb2cb4cfkkxA3LS4oqm8lYZWoDw&s">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Leche"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOOjdORn_JHiPmp4l0j4PFUOw1QJ-dcq3hOg&s" alt="Yogur">
+          <div class="card-body">
+            <h5 class="card-title">Yogur</h5>
+            <p class="card-text">Salud intestinal y digestiva gracias a los probióticos, el apoyo a la salud ósea por su alto contenido de calcio y fósforo, y una excelente fuente de proteínas de alta calidad.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Yogur"
+                data-price="6.20"
+                data-img="https://image.made-in-china.com/2f0j00MQjkgpsBhqrz/Packaging-Nuts-Bags-Dried-Zipper-Snacks-Packs-Transparent-Stand-up-Pouch-Zip-Lock-Food-Packaging-Food-Storage-Ziplock-Bag.webp">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Yogur"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://thefoodtech.com/wp-content/uploads/2021/10/Envase-abre-facil-para-quesos-trozados.jpg" alt="Queso">
+          <div class="card-body">
+            <h5 class="card-title">Queso</h5>
+            <p class="card-text">El queso es uno de los lácteos más adorados por todos los públicos. Se puede comer solo o acompañado, troceado o fundido, fresco o curado… Este alimento puede estar presente en nuestra vida de muchas formas, pero con solo una porción diaria podemos conseguir el aporte lácteo que necesitamos para llevar una alimentación completa y equilibrada.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Queso"
+                data-price="6.20"
+                data-img="https://image.made-in-china.com/2f0j00MQjkgpsBhqrz/Packaging-Nuts-Bags-Dried-Zipper-Snacks-Packs-Transparent-Stand-up-Pouch-Zip-Lock-Food-Packaging-Food-Storage-Ziplock-Bag.webp">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Queso"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://transporteinternacionalmango.wordpress.com/wp-content/uploads/2015/05/mango-dddfhjd.jpg" alt="Mango">
+          <div class="card-body">
+            <h5 class="card-title">Mango</h5>
+            <p class="card-text">Fortalecimiento del sistema inmunológico gracias a sus vitaminas A y C, la mejora de la digestión por su contenido de fibra y enzimas digestivas, y el apoyo a la salud de la piel y los ojos debido a sus antioxidantes.</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-success flex-grow-1 add-to-cart"
+                data-id="p03"
+                data-name="Mango"
+                data-price="6.20"
+                data-img="https://transporteinternacionalmango.wordpress.com/wp-content/uploads/2015/05/mango-dddfhjd.jpg">
+                Añadir Carrito
+              </button>
+              <button class="btn btn-success btn-whatsapp"
+                data-name="Mango"
+                data-price="6.20">
+                <i class="bi bi-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>    
+
+     
+
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section id="beneficios" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">¿Por qué elegir EcoMarket?</h2>
+
+      <div class="row text-center g-4">
+        <div class="col-md-4">
+          <i class="bi bi-shield-check fs-1 text-success"></i>
+          <h5 class="mt-3">Productos Certificados</h5>
+          <p>Alimentos frescos y responsables.</p>
+        </div>
+
+        <div class="col-md-4">
+          <i class="bi bi-truck fs-1 text-success"></i>
+          <h5 class="mt-3">Envío Rápido</h5>
+          <p>Entrega segura a tu hogar.</p>
+        </div>
+
+        <div class="col-md-4">
+          <i class="bi bi-credit-card fs-1 text-success"></i>
+          <h5 class="mt-3">Pagos Seguros</h5>
+          <p>Plataforma protegida y confiable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-4" id="contacto">
+    <div class="container">
+      <p class="mb-1">Kenyi Yerba © 2025 – Todos los derechos reservados</p>
+      <p><i class="bi bi-telephone"></i> +51 983101747 | <i class="bi bi-envelope"></i> Kenyi.Yerba@ecomarket.com</p>
+    </div>
+  </footer>
+
+  <!-- MODAL CARRITO -->
+  <div class="modal fade" id="cartModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h5 class="modal-title">Tu Carrito</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <div id="cart-items"></div>
+          <div class="d-flex justify-content-between align-items-center mt-3">
+            <h5>Total: S/ <span id="cart-total">0.00</span></h5>
+            <div>
+              <button id="clear-cart" class="btn btn-outline-danger me-2">Vaciar</button>
+              <button id="checkout-whatsapp" class="btn btn-success">
+                <i class="bi bi-whatsapp"></i> Pagar por WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL AUTH (LOGIN / REGISTER SIMPLE con LocalStorage) -->
+  <div class="modal fade" id="authModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h5 class="modal-title" id="authTitle">Iniciar Sesión</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body">
+          <!-- Login form -->
+          <form id="login-form">
+            <div class="mb-3">
+              <label class="form-label">Correo</label>
+              <input type="email" id="login-email" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Contraseña</label>
+              <input type="password" id="login-pass" class="form-control" required>
+            </div>
+            <div class="d-flex justify-content-between">
+              <button type="submit" class="btn btn-success">Entrar</button>
+              <button type="button" class="btn btn-link" id="show-register">Crear cuenta</button>
+            </div>
+          </form>
+
+          <!-- Register form (oculto inicialmente) -->
+          <form id="register-form" class="d-none">
+            <div class="mb-3">
+              <label class="form-label">Nombre</label>
+              <input type="text" id="reg-name" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Correo</label>
+              <input type="email" id="reg-email" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Contraseña</label>
+              <input type="password" id="reg-pass" class="form-control" required>
+            </div>
+            <div class="d-flex justify-content-between">
+              <button type="submit" class="btn btn-success">Crear cuenta</button>
+              <button type="button" class="btn btn-link" id="show-login">Ya tengo cuenta</button>
+            </div>
+          </form>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- SCRIPTS: Bootstrap + app.js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
